@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pagina-de-muestra.html
+
+Sitemap: https://easotarget.com/sitemap.xml

@@ -1,0 +1,6 @@
+# Herramientas/artefactos locales
+.playwright-mcp/
+
+# Sistema
+Thumbs.db
+.DS_Store

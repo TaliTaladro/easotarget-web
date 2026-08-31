@@ -1,0 +1,4 @@
+Estamos preparando una nueva versión estática de la web de Easo Target y queremos publicarla manteniendo el dominio easotarget.com. 
+Necesitamos saber quién gestiona actualmente el dominio y la zona DNS, y qué procedimiento seguís para apuntar el dominio al nuevo hosting.
+Por favor, antes de realizar cambios, facilitadnos una copia de la zona DNS actual, especialmente los registros MX, 
+para no interrumpir el correo electrónico. También queremos mantener temporalmente el WordPress antiguo como respaldo.

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 130" role="img" aria-label="Easo Target">
+  <rect x="3" y="3" width="214" height="124" rx="16" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+  <text x="18" y="62" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="46" fill="#3fae29">eas</text>
+  <g transform="translate(150,20)">
+    <rect x="0" y="0" width="46" height="34" rx="6" fill="#d9b45c" stroke="#1a1a1a" stroke-width="2"/>
+    <path d="M8 10 h30 M8 17 h30 M8 24 h30 M16 4 v26 M32 4 v26" stroke="#1a1a1a" stroke-width="1.4" fill="none"/>
+  </g>
+  <rect x="3" y="86" width="214" height="41" rx="0" fill="#000000"/>
+  <path d="M3 86 h214 v25 a16 16 0 0 1 -16 16 h-182 a16 16 0 0 1 -16 -16 z" fill="#000000"/>
+  <text x="110" y="113" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" letter-spacing="2" fill="#ffffff" text-anchor="middle">TARGET</text>
+</svg>
