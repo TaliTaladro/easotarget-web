@@ -7,7 +7,7 @@ Este fichero resume el estado real para retomar el trabajo otro día sin perder 
 Migrar `easotarget.com` (WordPress antiguo) a sitio estático HTML/CSS/JS manteniendo contenido,
 estructura de navegación y activos visuales originales.
 
-## 2. Estado al cierre de hoy (2026-08-25)
+## 2. Estado al cierre de hoy (2026-08-31)
 
 - [x] Exportado contenido WP: `easotarget.WordPress.2026-08-25.xml`.
 - [x] Exportado medios WP: `easotarget.WordPress.2026-08-25_medios.xml`.
@@ -16,6 +16,13 @@ estructura de navegación y activos visuales originales.
 - [x] Reemplazados placeholders SVG por fotos reales en Home y categorías principales.
 - [x] Añadidas galerías y bloques de texto en muchas páginas con mayor déficit.
 - [x] Auditoría WP vs HTML generada (`audit_wp_vs_html.csv`, `audit_wp_vs_html_v2.csv`).
+- [x] Analizada auditoría SEO externa (SE Ranking, jul-2025, sobre el WordPress antiguo) y comparada con el sitio estático: la mayoría de problemas ya no aplican por el cambio de arquitectura.
+- [x] Meta description única + `<link rel="canonical">` en las 46 páginas HTML.
+- [x] `robots.txt` y `sitemap.xml` en la raíz.
+- [x] Open Graph + Twitter Card en las 45 páginas indexables; JSON-LD `Organization` (home) y `LocalBusiness` (contacto).
+- [x] `redirects-legacy-wordpress.csv`: mapeo de URLs antiguas de WordPress → páginas nuevas, listo para convertir a `_redirects`/`.htaccess` cuando se decida el hosting final.
+- [x] Repo subido a GitHub: https://github.com/TaliTaladro/easotarget-web (rama `main`). Vista previa por GitHub Pages: https://talitaladro.github.io/easotarget-web/ (sin dominio propio, DNS de `easotarget.com` intencionadamente sin tocar).
+- [x] Workflow de GitHub Actions (`check-links.yml`) para detectar enlaces rotos en cada push/PR.
 - [ ] Aún quedan páginas con texto resumido respecto al WP original (pendiente de tercera pasada).
 - [ ] Formulario de contacto sigue sin backend.
 
@@ -84,6 +91,9 @@ Uso: sirven para detectar por página brecha de texto e imágenes frente al XML 
 3. Homogeneizar cabeceras/footers (algunas fichas aún están en formato mínimo legacy).
 4. Revisar naming/encoding de ficheros con caracteres acentuados en rutas de imagen.
 5. Decidir backend del formulario de contacto antes de publicación.
+6. Decidir hosting final (Netlify, Vercel, hosting tradicional…) para poder aplicar redirecciones 301 reales desde `redirects-legacy-wordpress.csv` (GitHub Pages no las soporta).
+7. Cuando el usuario lo confirme explícitamente: apuntar el dominio `easotarget.com` (DNS) al hosting elegido. **No hacerlo sin confirmación expresa.**
+8. `git`/`gh` ya están instalados en esta máquina; recordar refrescar el `PATH` en cada terminal nueva (ver notas de sesión) antes de usarlos.
 
 ## 8. Datos de contacto (consolidados)
 
@@ -91,3 +101,9 @@ Uso: sirven para detectar por página brecha de texto e imágenes frente al XML 
 - Teléfono: 670 414 420
 - Dirección fiscal: Paseo Serapio Mugica, 23 – 5º D (Local 18), 20016 Donostia-San Sebastián
 - Dirección operativa mostrada: Partida Tossal Redó, 37 Bajo, 03110 Mutxamel (Alicante)
+
+## 9. Repositorio y despliegue
+
+- Repo GitHub: https://github.com/TaliTaladro/easotarget-web (rama `main`)
+- Vista previa (GitHub Pages, sin dominio propio): https://talitaladro.github.io/easotarget-web/
+- `easotarget.com` NO está apuntado todavía a ningún hosting — pendiente de decisión y confirmación explícita del usuario antes de tocar DNS.
